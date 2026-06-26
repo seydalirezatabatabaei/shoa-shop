@@ -1,0 +1,21 @@
+.swiper {
+  position: relative;
+}
+
+.swiper-pagination {
+  position: absolute;
+  bottom: 129px !important;
+}
+
+.swiper-pagination-bullet {
+  width: 30px;
+  height: 4px;
+  border-radius: 2px;
+  background: #cbd5e1;
+  opacity: 1;
+}
+
+.swiper-pagination-bullet-active {
+  background: black;
+}
+

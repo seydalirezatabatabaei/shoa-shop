@@ -1,0 +1,1467 @@
+{
+  "brands": [
+    {
+      "id": "1",
+      "brand_name": "Nike",
+      "logo_style": "Minimalist",
+      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Logo_NIKE.svg"
+    },
+    {
+      "id": "2",
+      "brand_name": "Adidas",
+      "logo_style": "Geometric",
+      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Adidas_Logo.svg"
+    },
+    {
+      "id": "4",
+      "brand_name": "Reebok",
+      "logo_style": "Minimalist",
+      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Reebok_2019_logo.svg"
+    },
+    {
+      "id": "5",
+      "brand_name": "Converse",
+      "logo_style": "Classic",
+      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Converse_logo.svg"
+    },
+    {
+      "id": "7",
+      "brand_name": "Vans",
+      "logo_style": "Typography",
+      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Vans-logo.svg"
+    },
+    {
+      "id": "8",
+      "brand_name": "Jordan",
+      "logo_style": "Figurative",
+      "logo_url": "https://upload.wikimedia.org/wikipedia/en/3/37/Jumpman_logo.svg"
+    },
+    {
+      "id": "9",
+      "brand_name": "Asics",
+      "logo_style": "Symbolic",
+      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Asics_Logo.svg"
+    },
+    {
+      "id": "3",
+      "brand_name": "Puma",
+      "logo_style": "Pictorial",
+      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Puma_Logo.svg"
+    },
+    {
+      "id": "10",
+      "brand_name": "Under Armour",
+      "logo_style": "Monogram",
+      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Under_Armour_logo.svg"
+    },
+    {
+      "id": "11",
+      "brand_name": "Fila",
+      "logo_style": "Geometric",
+      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Fila_logo.svg"
+    },
+    {
+      "id": "12",
+      "brand_name": "Skechers",
+      "logo_style": "Typography",
+      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Skechers_logo.svg"
+    },
+    {
+      "id": "13",
+      "brand_name": "Saucony",
+      "logo_style": "Symbolic",
+      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Saucony_logo.svg"
+    },
+    {
+      "id": "14",
+      "brand_name": "Brooks",
+      "logo_style": "Minimalist",
+      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Brooks_Sports_Logo.svg"
+    },
+    {
+      "id": "6",
+      "brand_name": "New Balance",
+      "logo_style": "Minimalist",
+      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/New_Balance_logo.svg"
+    },
+    {
+      "id": "15",
+      "brand_name": "Mizuno",
+      "logo_style": "Abstract",
+      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Mizuno_logo.svg"
+    },
+    {
+      "id": "16",
+      "brand_name": "Salomon",
+      "logo_style": "Typography",
+      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Salomon_logo.svg"
+    },
+    {
+      "id": "17",
+      "brand_name": "Timberland",
+      "logo_style": "Pictorial",
+      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Timberland_logo.svg"
+    },
+    {
+      "id": "18",
+      "brand_name": "Dr. Martens",
+      "logo_style": "Typography",
+      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Dr._Martens_logo.svg"
+    },
+    {
+      "id": "19",
+      "brand_name": "Crocs",
+      "logo_style": "Cartoon",
+      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Crocs_logo.svg"
+    },
+    {
+      "id": "20",
+      "brand_name": "Diadora",
+      "logo_style": "Symbolic",
+      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Diadora_logo.svg"
+    }
+  ],
+  "shoes": [
+    {
+      "id": "1",
+      "brand": "Nike",
+      "title": "Falkon Running Blue",
+      "category": "running",
+      "sizes": [
+        40,
+        41,
+        42
+      ],
+      "colors": [
+        "#0000FF"
+      ],
+      "rating": 4.5,
+      "sold_count": 120,
+      "description": "A premium running shoe designed for professional athletes seeking maximum comfort and performance. This shoe features an engineered mesh upper for superior breathability and a responsive foam midsole that effectively absorbs shock during long-distance runs. The durable rubber outsole provides excellent traction on both track and road surfaces, making it ideal for daily training sessions.",
+      "price": 1200,
+      "discount_percent": 15,
+      "is_available": true,
+      "created_at": "2024-01-15",
+      "tags": [
+        "running",
+        "sport",
+        "comfort",
+        "blue"
+      ],
+      "image_urls": [
+        "https://dkstatics-public.digikala.com/digikala-products/7275c3379947722cc58a3b14901f696fd1081fac_1766944973.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/format,webp/quality,q_80"
+      ]
+    },
+    {
+      "id": "2",
+      "brand": "Adidas",
+      "title": "Falkon Sport Black",
+      "category": "training",
+      "sizes": [
+        41,
+        42,
+        43
+      ],
+      "colors": [
+        "#000000"
+      ],
+      "rating": 4.2,
+      "sold_count": 95,
+      "description": "A lightweight and breathable training shoe engineered for versatile athletic activities. Featuring breathable mesh material and modern design elements, this shoe minimizes foot pressure while providing stable support during dynamic movements. The flexible midsole of the Falkon Sport Black enhances comfort during various training exercises, while its sleek black color complements any athletic outfit.",
+      "price": 1250,
+      "discount_percent": 12,
+      "is_available": true,
+      "created_at": "2024-01-18",
+      "tags": [
+        "training",
+        "sport",
+        "breathable",
+        "black"
+      ],
+      "image_urls": [
+        "https://dkstatics-public.digikala.com/digikala-products/b71786b76f1fc6c6df20d2d5308df097fcca1cd2_1755771219.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/format,webp/quality,q_80"
+      ]
+    },
+    {
+      "id": "3",
+      "brand": "Puma",
+      "title": "Falkon Gym Edition",
+      "category": "gym",
+      "sizes": [
+        40,
+        42,
+        44
+      ],
+      "colors": [
+        "#808080"
+      ],
+      "rating": 4.6,
+      "sold_count": 210,
+      "description": "A high-performance shoe specifically designed for gym workouts and weightlifting sessions. Built with reinforced arch support and enhanced stability features, this shoe provides exceptional support during heavy lifting. The specialized outsole pattern offers superior grip on gym floors, ensuring safe and confident movements during intense training sessions.",
+      "price": 1300,
+      "discount_percent": 18,
+      "is_available": true,
+      "created_at": "2024-01-22",
+      "tags": [
+        "gym",
+        "fitness",
+        "performance",
+        "grey"
+      ],
+      "image_urls": [
+        "https://dkstatics-public.digikala.com/digikala-products/58adb249c7abc2b17f742d8de570b958c895fbd5_1762504668.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/format,webp/quality,q_80"
+      ]
+    },
+    {
+      "id": "4",
+      "brand": "New Balance",
+      "title": "Falkon Daily Runner",
+      "category": "casual",
+      "sizes": [
+        39,
+        40,
+        41
+      ],
+      "colors": [
+        "#0000FF",
+        "#FFFFFF"
+      ],
+      "rating": 4.4,
+      "sold_count": 88,
+      "description": "A casual daily-use runner perfect for everyday activities and leisure time. The eye-catching blue and white color combination makes it versatile for various outfits. Featuring moisture-wicking materials, this shoe keeps your feet dry and comfortable during hot summer days. Ideal for people who spend significant time walking on streets and urban environments.",
+      "price": 1150,
+      "discount_percent": 10,
+      "is_available": true,
+      "created_at": "2024-01-25",
+      "tags": [
+        "casual",
+        "daily",
+        "comfortable",
+        "blue-white"
+      ],
+      "image_urls": [
+        "https://dkstatics-public.digikala.com/digikala-products/84ee448f8c7cdaaaeaf6a190ee8310355943c350_1770486498.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/format,webp/quality,q_80"
+      ]
+    },
+    {
+      "id": "5",
+      "brand": "Reebok",
+      "title": "Falkon Pro Training",
+      "category": "professional",
+      "sizes": [
+        41,
+        42,
+        43
+      ],
+      "colors": [
+        "#000000",
+        "#FF8C00"
+      ],
+      "rating": 4.7,
+      "sold_count": 305,
+      "description": "A professional-grade training shoe engineered for serious athletes and dedicated sports enthusiasts. Advanced energy absorption and return technology ensures optimal performance during intense workouts. The striking black and orange color combination not only looks professional but also symbolizes high-performance capabilities. Perfect for competitions and rigorous training sessions.",
+      "price": 1400,
+      "discount_percent": 20,
+      "is_available": true,
+      "created_at": "2024-02-01",
+      "tags": [
+        "professional",
+        "training",
+        "athlete",
+        "high-performance"
+      ],
+      "image_urls": [
+        "https://dkstatics-public.digikala.com/digikala-products/c26c44dd6fba4625bd8183bb67dead8e7bf4d07c_1767022065.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/format,webp/quality,q_80"
+      ]
+    },
+    {
+      "id": "6",
+      "brand": "Asics",
+      "title": "Falkon Urban Sneaker",
+      "category": "urban",
+      "sizes": [
+        40,
+        41,
+        42
+      ],
+      "colors": [
+        "#FFFFFF"
+      ],
+      "rating": 4.3,
+      "sold_count": 145,
+      "description": "A stylish white urban sneaker perfect for expressing modern street style and contemporary fashion. The matte white finish looks elegant and coordinates seamlessly with any pants and shirt combination. Crafted from a combination of canvas and genuine leather, this shoe achieves a perfect balance of classic and modern aesthetics. Extremely popular among fashion-conscious young adults.",
+      "price": 1280,
+      "discount_percent": 8,
+      "is_available": true,
+      "created_at": "2024-02-05",
+      "tags": [
+        "urban",
+        "streetwear",
+        "casual",
+        "white"
+      ],
+      "image_urls": [
+        "https://dkstatics-public.digikala.com/digikala-products/6bffc2c53ed0c32423ba89dc4e9c49e5e166f9cc_1768232778.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/format,webp/quality,q_80"
+      ]
+    },
+    {
+      "id": "7",
+      "brand": "Mizuno",
+      "title": "Falkon X-Speed",
+      "category": "running",
+      "sizes": [
+        42,
+        43,
+        44
+      ],
+      "colors": [
+        "#000080"
+      ],
+      "rating": 4.5,
+      "sold_count": 170,
+      "description": "An ultra-light and dynamic running shoe engineered for speed-focused runners. Featuring a super lightweight design and aerodynamic construction to minimize air resistance. The embedded Carbon Plate technology in the insole ensures efficient energy transfer with every stride. Perfect for competitive runners and team athletes seeking maximum performance and speed.",
+      "price": 1350,
+      "discount_percent": 14,
+      "is_available": true,
+      "created_at": "2024-02-10",
+      "tags": [
+        "running",
+        "speed",
+        "lightweight",
+        "navy"
+      ],
+      "image_urls": [
+        "https://dkstatics-public.digikala.com/digikala-products/e7210ef4ac220c543e50b49d0778bd99b6afc673_1755787685.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/format,webp/quality,q_80"
+      ]
+    },
+    {
+      "id": "8",
+      "brand": "Saucony",
+      "title": "Falkon Comfort Fit",
+      "category": "walking",
+      "sizes": [
+        39,
+        40,
+        41
+      ],
+      "colors": [
+        "#808080",
+        "#DC143C"
+      ],
+      "rating": 4.1,
+      "sold_count": 60,
+      "description": "An exceptionally comfortable walking shoe designed for long-distance walking and extended leisure activities. Featuring an ultra-soft midsole and integrated gel-cushioning insoles that provide superior comfort. The grey and red color combination offers a neutral yet athletic appearance. Highly recommended for adults and individuals with extended standing activities.",
+      "price": 1100,
+      "discount_percent": 5,
+      "is_available": true,
+      "created_at": "2024-02-15",
+      "tags": [
+        "walking",
+        "comfort",
+        "casual",
+        "grey-red"
+      ],
+      "image_urls": [
+        "https://dkstatics-public.digikala.com/digikala-products/038d658c6e13f0b93ccb5ad317bd94fc9891bc8d_1779449721.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/format,webp/quality,q_80"
+      ]
+    },
+    {
+      "id": "9",
+      "brand": "Brooks",
+      "title": "Falkon Trail Master",
+      "category": "outdoor",
+      "sizes": [
+        41,
+        42,
+        43
+      ],
+      "colors": [
+        "#8B4513"
+      ],
+      "rating": 4.8,
+      "sold_count": 410,
+      "description": "A rugged adventure and hiking shoe designed for challenging trails and mountainous terrain. Built with reinforced outsoles and deep tread patterns that provide exceptional traction on uneven surfaces. The upper is constructed from durable leather and water-resistant materials, protecting your feet in harsh outdoor conditions. An absolute favorite among mountaineers and hiking enthusiasts.",
+      "price": 1500,
+      "discount_percent": 22,
+      "is_available": true,
+      "created_at": "2024-02-20",
+      "tags": [
+        "outdoor",
+        "hiking",
+        "trail",
+        "rugged"
+      ],
+      "image_urls": [
+        "https://dkstatics-public.digikala.com/digikala-products/3be2e93efc0dd29e0159967614042c51f2eca86d_1722771882.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/format,webp/quality,q_80"
+      ]
+    },
+    {
+      "id": "10",
+      "brand": "Hoka",
+      "title": "Falkon Classic Black",
+      "category": "classic",
+      "sizes": [
+        40,
+        41
+      ],
+      "colors": [
+        "#000000",
+        "#FFFFFF"
+      ],
+      "rating": 4.4,
+      "sold_count": 130,
+      "description": "A timeless classic shoe featuring a timeless design suitable for everyday wear across all seasons. The striking black and white combination is incredibly versatile and works perfectly with any outfit in your wardrobe. Constructed from genuine leather and cotton canvas, this shoe is built to withstand years of regular use. The ideal choice for those who appreciate simplicity and classic aesthetics.",
+      "price": 1200,
+      "discount_percent": 11,
+      "is_available": true,
+      "created_at": "2024-02-25",
+      "tags": [
+        "classic",
+        "timeless",
+        "black-white",
+        "casual"
+      ],
+      "image_urls": [
+        "https://dkstatics-public.digikala.com/digikala-products/735b88321e1efee512dcbcb1d9590de288d52442_1755788649.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/format,webp/quality,q_80"
+      ]
+    },
+    {
+      "id": "11",
+      "brand": "Nike",
+      "title": "Falkon Elite",
+      "category": "premium",
+      "sizes": [
+        42,
+        43
+      ],
+      "colors": [
+        "#808080",
+        "#FF8C00"
+      ],
+      "rating": 4.9,
+      "sold_count": 520,
+      "description": "An elite premium shoe engineered for elite athletes and professional competitors. Manufactured using the highest quality materials and cutting-edge world technologies. The midsole features nitrogen-infused foam that is significantly lighter and more responsive than conventional options. The sophisticated grey and orange color scheme presents an ambitious and high-end appearance.",
+      "price": 1600,
+      "discount_percent": 25,
+      "is_available": true,
+      "created_at": "2024-03-01",
+      "tags": [
+        "premium",
+        "elite",
+        "performance",
+        "luxury"
+      ],
+      "image_urls": [
+        "https://dkstatics-public.digikala.com/digikala-products/894c56c08e69a9276b3c9e31ce3ad24823f7836d_1755788649.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/format,webp/quality,q_80"
+      ]
+    },
+    {
+      "id": "12",
+      "brand": "Adidas",
+      "title": "Falkon Runner Pro",
+      "category": "running",
+      "sizes": [
+        40,
+        41,
+        42,
+        43
+      ],
+      "colors": [
+        "#FF0000"
+      ],
+      "rating": 4.6,
+      "sold_count": 195,
+      "description": "A dynamic running shoe combining speed with comfort for all types of runners. Features advanced impact absorption technology and a streamlined design. The responsive foam provides excellent energy return during each stride. Perfect for both amateur and professional runners looking for that competitive edge.",
+      "price": 1300,
+      "discount_percent": 16,
+      "is_available": true,
+      "created_at": "2024-03-05",
+      "tags": [
+        "running",
+        "performance",
+        "red",
+        "sport"
+      ],
+      "image_urls": [
+        "https://dkstatics-public.digikala.com/digikala-products/3cf5a4975a59a5e6ce44e4e9c70dfbb048cece60_1780174449.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/format,webp/quality,q_80"
+      ]
+    },
+    {
+      "id": "13",
+      "brand": "Puma",
+      "title": "Falkon Force Training",
+      "category": "training",
+      "sizes": [
+        41,
+        42,
+        43,
+        44
+      ],
+      "colors": [
+        "#4169E1"
+      ],
+      "rating": 4.4,
+      "sold_count": 156,
+      "description": "A powerful training shoe designed to handle intense workouts and strength training exercises. The reinforced heel counter provides excellent stability during lateral movements. Superior grip ensures safe footing on any gym surface. Ideal for personal trainers and fitness enthusiasts.",
+      "price": 1280,
+      "discount_percent": 13,
+      "is_available": true,
+      "created_at": "2024-03-10",
+      "tags": [
+        "training",
+        "gym",
+        "strength",
+        "blue"
+      ],
+      "image_urls": [
+        "https://dkstatics-public.digikala.com/digikala-products/b7c07633880e40a3a05ad871ed7a10dde98fcec3_1780501958.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/format,webp/quality,q_80"
+      ]
+    },
+    {
+      "id": "14",
+      "brand": "New Balance",
+      "title": "Falkon Street Style",
+      "category": "urban",
+      "sizes": [
+        39,
+        40,
+        41,
+        42
+      ],
+      "colors": [
+        "#00FF00"
+      ],
+      "rating": 4.3,
+      "sold_count": 134,
+      "description": "A vibrant street-style sneaker that makes a bold fashion statement. The eye-catching green color stands out in any crowd and works great for casual urban settings. Premium canvas construction ensures durability for everyday wear. Perfect for those wanting to express their unique style.",
+      "price": 1180,
+      "discount_percent": 9,
+      "is_available": true,
+      "created_at": "2024-03-15",
+      "tags": [
+        "urban",
+        "style",
+        "green",
+        "casual"
+      ],
+      "image_urls": [
+        "https://dkstatics-public.digikala.com/digikala-products/bd3e072f36dfc6d7af4a68bcf1e2a8780bcd3f9b_1770494970.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/format,webp/quality,q_80"
+      ]
+    },
+    {
+      "id": "15",
+      "brand": "Reebok",
+      "title": "Falkon Velocity Run",
+      "category": "running",
+      "sizes": [
+        41,
+        42,
+        43
+      ],
+      "colors": [
+        "#FFD700"
+      ],
+      "rating": 4.7,
+      "sold_count": 267,
+      "description": "An ultra-responsive running shoe engineered for speed enthusiasts and sprint athletes. Features cutting-edge foam technology that maximizes energy return. The lightweight construction minimizes fatigue during long runs. The gold color adds a premium touch to your running gear.",
+      "price": 1450,
+      "discount_percent": 19,
+      "is_available": true,
+      "created_at": "2024-03-20",
+      "tags": [
+        "running",
+        "speed",
+        "gold",
+        "performance"
+      ],
+      "image_urls": [
+        "https://dkstatics-public.digikala.com/digikala-products/35599ec7ee9e19d2c7abb90e16de1d6cbf1848c2_1674075021.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/format,webp/quality,q_80"
+      ]
+    },
+    {
+      "id": "16",
+      "brand": "Asics",
+      "title": "Falkon Comfort Walk",
+      "category": "walking",
+      "sizes": [
+        38,
+        39,
+        40,
+        41
+      ],
+      "colors": [
+        "#A9A9A9"
+      ],
+      "rating": 4.2,
+      "sold_count": 98,
+      "description": "A supremely comfortable walking shoe ideal for extended outdoor walks and casual strolls. The cushioned footbed reduces foot fatigue significantly. Breathable upper materials keep feet cool throughout the day. A perfect companion for daily recreational activities.",
+      "price": 1080,
+      "discount_percent": 6,
+      "is_available": true,
+      "created_at": "2024-03-25",
+      "tags": [
+        "walking",
+        "comfort",
+        "casual",
+        "grey"
+      ],
+      "image_urls": [
+        "https://dkstatics-public.digikala.com/digikala-products/2fc02e8a1660a75cc12db5a4dbc5371b3bc01ef4_1696446567.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/format,webp/quality,q_80"
+      ]
+    },
+    {
+      "id": "17",
+      "brand": "Mizuno",
+      "title": "Falkon Outdoor Adventure",
+      "category": "outdoor",
+      "sizes": [
+        40,
+        41,
+        42,
+        43,
+        44
+      ],
+      "colors": [
+        "#8B7355"
+      ],
+      "rating": 4.7,
+      "sold_count": 334,
+      "description": "A versatile adventure shoe suited for diverse outdoor activities and unpredictable terrain. Built with waterproof materials and aggressive tread patterns for maximum grip. The reinforced toe protection shields against rough obstacles. Ideal for backpacking, hiking, and wilderness exploration.",
+      "price": 1520,
+      "discount_percent": 21,
+      "is_available": true,
+      "created_at": "2024-04-01",
+      "tags": [
+        "outdoor",
+        "adventure",
+        "waterproof",
+        "brown"
+      ],
+      "image_urls": [
+        "https://dkstatics-public.digikala.com/digikala-products/6bffc2c53ed0c32423ba89dc4e9c49e5e166f9cc_1768232778.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/format,webp/quality,q_80"
+      ]
+    },
+    {
+      "id": "18",
+      "brand": "Saucony",
+      "title": "Falkon Power Lift",
+      "category": "gym",
+      "sizes": [
+        41,
+        42,
+        43,
+        44
+      ],
+      "colors": [
+        "#DC143C"
+      ],
+      "rating": 4.5,
+      "sold_count": 178,
+      "description": "A specialized weightlifting shoe designed specifically for strength athletes and powerlifters. Features a raised heel for better positioning during squats and a solid base for deadlifts. Extra padding protects against heavy impacts. The crimson red color symbolizes power and intensity.",
+      "price": 1420,
+      "discount_percent": 17,
+      "is_available": true,
+      "created_at": "2024-04-05",
+      "tags": [
+        "gym",
+        "weightlifting",
+        "power",
+        "red"
+      ],
+      "image_urls": [
+        "https://dkstatics-public.digikala.com/digikala-products/84c20f7cec2845a3b6d152e18c5732bb0c631110_1780129471.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/format,webp/quality,q_80"
+      ]
+    },
+    {
+      "id": "19",
+      "brand": "Brooks",
+      "title": "Falkon Urban Glide",
+      "category": "urban",
+      "sizes": [
+        40,
+        41,
+        42
+      ],
+      "colors": [
+        "#1C1C1C"
+      ],
+      "rating": 4.4,
+      "sold_count": 142,
+      "description": "A sleek urban shoe designed for smooth gliding through city streets. The minimalist design works with virtually any casual or semi-formal outfit. Premium materials ensure longevity and sustained comfort. Perfect for urban professionals and fashion-forward individuals.",
+      "price": 1240,
+      "discount_percent": 10,
+      "is_available": true,
+      "created_at": "2024-04-10",
+      "tags": [
+        "urban",
+        "style",
+        "sleek",
+        "black"
+      ],
+      "image_urls": [
+        "https://dkstatics-public.digikala.com/digikala-products/9b669091f7368b9dfb50aead9777d92b553f82e8_1777982306.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/format,webp/quality,q_80"
+      ]
+    },
+    {
+      "id": "20",
+      "brand": "Hoka",
+      "title": "Falkon Sprint Champion",
+      "category": "running",
+      "sizes": [
+        42,
+        43,
+        44
+      ],
+      "colors": [
+        "#FF1493"
+      ],
+      "rating": 4.8,
+      "sold_count": 445,
+      "description": "A championship-grade running shoe engineered for sprinters and competitive runners. Lightweight design reduces fatigue during high-speed running. The carbon-infused sole offers superior responsiveness and ground contact. Deep pink color makes a bold statement on the track.",
+      "price": 1680,
+      "discount_percent": 24,
+      "is_available": true,
+      "created_at": "2024-04-15",
+      "tags": [
+        "running",
+        "sprint",
+        "champion",
+        "pink"
+      ],
+      "image_urls": [
+        "https://dkstatics-public.digikala.com/digikala-products/4e66d8a9da13a824ea484539ef5122ef9aaadbfd_1771526791.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/format,webp/quality,q_80"
+      ]
+    },
+    {
+      "id": "21",
+      "brand": "Nike",
+      "title": "Falkon Cross Training",
+      "category": "training",
+      "sizes": [
+        39,
+        40,
+        41,
+        42,
+        43
+      ],
+      "colors": [
+        "#20B2AA"
+      ],
+      "rating": 4.3,
+      "sold_count": 167,
+      "description": "A versatile cross-training shoe suitable for multiple athletic disciplines and mixed workouts. Offers multi-directional stability for sudden changes in movement. Responsive cushioning protects joints during high-impact exercises. The light sea green color keeps you looking fresh during workouts.",
+      "price": 1320,
+      "discount_percent": 14,
+      "is_available": true,
+      "created_at": "2024-04-20",
+      "tags": [
+        "training",
+        "cross-training",
+        "versatile",
+        "teal"
+      ],
+      "image_urls": [
+        "https://dkstatics-public.digikala.com/digikala-products/3f858f6a177276c7eb1bd7898808182dfae149b2_1771527862.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/format,webp/quality,q_80"
+      ]
+    },
+    {
+      "id": "22",
+      "brand": "Adidas",
+      "title": "Falkon Casual Comfort",
+      "category": "casual",
+      "sizes": [
+        38,
+        39,
+        40,
+        41,
+        42
+      ],
+      "colors": [
+        "#D3D3D3"
+      ],
+      "rating": 4.1,
+      "sold_count": 112,
+      "description": "A comfortable casual shoe perfect for everyday wear and relaxed weekend activities. Simple yet elegant design goes with almost any outfit. Breathable materials ensure all-day comfort without any restrictions. Great for those who prioritize comfort over style statements.",
+      "price": 1120,
+      "discount_percent": 7,
+      "is_available": true,
+      "created_at": "2024-04-25",
+      "tags": [
+        "casual",
+        "comfort",
+        "light-grey",
+        "everyday"
+      ],
+      "image_urls": [
+        "https://dkstatics-public.digikala.com/digikala-products/d749293efe2f1fc2a870ff47a2f15a4ce3b1250a_1780502036.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/format,webp/quality,q_80"
+      ]
+    },
+    {
+      "id": "23",
+      "brand": "Puma",
+      "title": "Falkon All Terrain",
+      "category": "outdoor",
+      "sizes": [
+        40,
+        41,
+        42,
+        43
+      ],
+      "colors": [
+        "#654321"
+      ],
+      "rating": 4.6,
+      "sold_count": 289,
+      "description": "A rugged all-terrain shoe designed to handle any type of outdoor environment and challenging conditions. Features aggressive tread for maximum traction and stability on various surfaces. Durable construction withstands repeated impacts and rough usage. Essential for serious outdoor enthusiasts and adventure seekers.",
+      "price": 1480,
+      "discount_percent": 20,
+      "is_available": true,
+      "created_at": "2024-05-01",
+      "tags": [
+        "outdoor",
+        "all-terrain",
+        "rugged",
+        "brown"
+      ],
+      "image_urls": [
+        "https://dkstatics-public.digikala.com/digikala-products/c2c3ff568134b70dd2e68955524b53e4f5af7186_1782116239.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/format,webp/quality,q_80"
+      ]
+    },
+    {
+      "id": "24",
+      "brand": "New Balance",
+      "title": "Falkon Gym Master",
+      "category": "gym",
+      "sizes": [
+        41,
+        42,
+        43,
+        44
+      ],
+      "colors": [
+        "#191970"
+      ],
+      "rating": 4.5,
+      "sold_count": 201,
+      "description": "A master-grade gym shoe engineered for serious fitness enthusiasts and bodybuilders. Superior ankle support and foot stability during complex movements. Anti-slip rubber outsole ensures safety during cardio and lifting. Midnight blue color represents dedication and serious training.",
+      "price": 1380,
+      "discount_percent": 16,
+      "is_available": true,
+      "created_at": "2024-05-05",
+      "tags": [
+        "gym",
+        "fitness",
+        "stability",
+        "navy"
+      ],
+      "image_urls": [
+        "https://dkstatics-public.digikala.com/digikala-products/364a63774f5c329edc4f82df78f077edfb824e1a_1781341169.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/format,webp/quality,q_80"
+      ]
+    },
+    {
+      "id": "25",
+      "brand": "Reebok",
+      "title": "Falkon Street Runner",
+      "category": "running",
+      "sizes": [
+        40,
+        41,
+        42,
+        43
+      ],
+      "colors": [
+        "#32CD32"
+      ],
+      "rating": 4.4,
+      "sold_count": 156,
+      "description": "A street-style running shoe that combines performance with urban aesthetics. Lime green color is perfect for visibility and style. Lightweight construction allows for easy daily runs around the neighborhood. Great for casual runners who prefer running on paved surfaces.",
+      "price": 1260,
+      "discount_percent": 12,
+      "is_available": true,
+      "created_at": "2024-05-10",
+      "tags": [
+        "running",
+        "street",
+        "green",
+        "casual"
+      ],
+      "image_urls": [
+        "https://dkstatics-public.digikala.com/digikala-products/e3a0180d1aaf25a4ecca73110de5c9e7fffc9af5_1780130525.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/format,webp/quality,q_80"
+      ]
+    },
+    {
+      "id": "26",
+      "brand": "Asics",
+      "title": "Falkon Leisure Walk",
+      "category": "walking",
+      "sizes": [
+        38,
+        39,
+        40,
+        41,
+        42
+      ],
+      "colors": [
+        "#F5DEB3"
+      ],
+      "rating": 4.2,
+      "sold_count": 124,
+      "description": "A leisurely walking shoe designed for slow-paced recreational walks and casual strolls. Soft cushioning provides exceptional comfort for extended wear throughout the day. The wheat color complements summer and casual outfits beautifully. Perfect for seniors and those seeking maximum comfort during walking.",
+      "price": 1090,
+      "discount_percent": 5,
+      "is_available": true,
+      "created_at": "2024-05-15",
+      "tags": [
+        "walking",
+        "leisure",
+        "wheat",
+        "comfort"
+      ],
+      "image_urls": [
+        "https://dkstatics-public.digikala.com/digikala-products/e6896b2fb8e2bb65e71cfeb8e7c9b3d122671171_1771528230.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/format,webp/quality,q_80"
+      ]
+    },
+    {
+      "id": "27",
+      "brand": "Mizuno",
+      "title": "Falkon Mountain Peak",
+      "category": "outdoor",
+      "sizes": [
+        41,
+        42,
+        43,
+        44
+      ],
+      "colors": [
+        "#4B0082"
+      ],
+      "rating": 4.7,
+      "sold_count": 378,
+      "description": "A mountain-specialized shoe for serious hikers and mountaineers tackling challenging peaks. Advanced grip technology handles slippery and icy surfaces confidently. Insulated construction keeps feet warm in cold mountain conditions. Deep indigo color blends with mountain environments naturally.",
+      "price": 1650,
+      "discount_percent": 23,
+      "is_available": true,
+      "created_at": "2024-05-20",
+      "tags": [
+        "outdoor",
+        "mountain",
+        "hiking",
+        "indigo"
+      ],
+      "image_urls": [
+        "https://dkstatics-public.digikala.com/digikala-products/2a3f1d24b519653e0d2c5b63bad9d7c75a812298_1771528136.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/format,webp/quality,q_80"
+      ]
+    },
+    {
+      "id": "28",
+      "brand": "Saucony",
+      "title": "Falkon Studio Training",
+      "category": "training",
+      "sizes": [
+        40,
+        41,
+        42,
+        43
+      ],
+      "colors": [
+        "#FF69B4"
+      ],
+      "rating": 4.3,
+      "sold_count": 189,
+      "description": "A studio-focused training shoe perfect for fitness classes and indoor workouts. Superior pivot support for dance-oriented movements and quick direction changes. Lightweight design doesn't fatigue feet during prolonged studio sessions. Hot pink color adds energy to your training wardrobe.",
+      "price": 1310,
+      "discount_percent": 13,
+      "is_available": true,
+      "created_at": "2024-05-25",
+      "tags": [
+        "training",
+        "studio",
+        "fitness",
+        "pink"
+      ],
+      "image_urls": [
+        "https://dkstatics-public.digikala.com/digikala-products/5621da6f998a2046c2381cbbd3429040f0a3c701_1778615613.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/format,webp/quality,q_80"
+      ]
+    },
+    {
+      "id": "29",
+      "brand": "Brooks",
+      "title": "Falkon Iconic Style",
+      "category": "urban",
+      "sizes": [
+        39,
+        40,
+        41,
+        42,
+        43
+      ],
+      "colors": [
+        "#00CED1"
+      ],
+      "rating": 4.4,
+      "sold_count": 167,
+      "description": "An iconic style shoe that makes a statement without saying a word. Dark turquoise color is unique and eye-catching while remaining versatile. Premium construction ensures long-lasting durability and sustained style. Perfect for trendsetters and fashion innovators.",
+      "price": 1290,
+      "discount_percent": 11,
+      "is_available": true,
+      "created_at": "2024-06-01",
+      "tags": [
+        "urban",
+        "style",
+        "turquoise",
+        "iconic"
+      ],
+      "image_urls": [
+        "https://dkstatics-public.digikala.com/digikala-products/e2fbd47c3d79289f040004db7a6ad97b2dd52489_1777983838.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/format,webp/quality,q_80"
+      ]
+    },
+    {
+      "id": "30",
+      "brand": "Hoka",
+      "title": "Falkon Express Run",
+      "category": "running",
+      "sizes": [
+        41,
+        42,
+        43,
+        44
+      ],
+      "colors": [
+        "#FF4500"
+      ],
+      "rating": 4.6,
+      "sold_count": 223,
+      "description": "A fast-paced running shoe for runners who value speed and efficiency in their training. Aerodynamic design minimizes wind resistance during high-speed runs. Energy-return technology ensures powerful push-offs with every stride. Bright orange-red color commands attention on any track.",
+      "price": 1420,
+      "discount_percent": 18,
+      "is_available": true,
+      "created_at": "2024-06-05",
+      "tags": [
+        "running",
+        "speed",
+        "express",
+        "orange-red"
+      ],
+      "image_urls": [
+        "https://dkstatics-public.digikala.com/digikala-products/c8489a76522524a612e8283ef193fac77aad5103_1782058223.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/format,webp/quality,q_80"
+      ]
+    },
+    {
+      "id": "31",
+      "brand": "Nike",
+      "title": "Falkon Flex Walking",
+      "category": "walking",
+      "sizes": [
+        38,
+        39,
+        40,
+        41
+      ],
+      "colors": [
+        "#B0C4DE"
+      ],
+      "rating": 4.1,
+      "sold_count": 103,
+      "description": "A flexible walking shoe designed for those who prefer adaptive footwear during their daily walks. Joint-friendly construction minimizes impact on knees and ankles. Flexible sole adapts to natural foot movement for enhanced comfort. Light steel blue color is calm and soothing.",
+      "price": 1110,
+      "discount_percent": 6,
+      "is_available": true,
+      "created_at": "2024-06-10",
+      "tags": [
+        "walking",
+        "flex",
+        "comfort",
+        "blue"
+      ],
+      "image_urls": [
+        "https://dkstatics-public.digikala.com/digikala-products/655c142ca40b7ef82fd20c4469f53a274a4b5a03_1782147281.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/format,webp/quality,q_80"
+      ]
+    },
+    {
+      "id": "32",
+      "brand": "Adidas",
+      "title": "Falkon Premium Fit",
+      "category": "premium",
+      "sizes": [
+        40,
+        41,
+        42,
+        43
+      ],
+      "colors": [
+        "#DAA520"
+      ],
+      "rating": 4.7,
+      "sold_count": 298,
+      "description": "A premium-fit shoe offering luxury and performance in perfect balance. Hand-stitched construction ensures superior build quality and durability. Premium materials provide exceptional comfort and breathability. Goldenrod color represents wealth and premium quality.",
+      "price": 1560,
+      "discount_percent": 21,
+      "is_available": true,
+      "created_at": "2024-06-15",
+      "tags": [
+        "premium",
+        "luxury",
+        "fit",
+        "gold"
+      ],
+      "image_urls": [
+        "https://dkstatics-public.digikala.com/digikala-products/38c781c132f366703c8885907bb4d78096374461_1662391698.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/format,webp/quality,q_80"
+      ]
+    },
+    {
+      "id": "33",
+      "brand": "Puma",
+      "title": "Falkon Active Sport",
+      "category": "running",
+      "sizes": [
+        40,
+        41,
+        42,
+        43
+      ],
+      "colors": [
+        "#228B22"
+      ],
+      "rating": 4.5,
+      "sold_count": 178,
+      "description": "An actively engaging sport shoe for athletes pursuing diverse athletic disciplines. Comprehensive support system handles various sports movements effectively. Superior shock absorption protects joints during intense activities. Forest green color provides natural and appealing aesthetics.",
+      "price": 1340,
+      "discount_percent": 15,
+      "is_available": true,
+      "created_at": "2024-06-20",
+      "tags": [
+        "sport",
+        "running",
+        "active",
+        "green"
+      ],
+      "image_urls": [
+        "https://dkstatics-public.digikala.com/digikala-products/e06b94b5de044d014ce9e64b11b23bc147968284_1781340920.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/format,webp/quality,q_80"
+      ]
+    },
+    {
+      "id": "34",
+      "brand": "New Balance",
+      "title": "Falkon Smooth Glide",
+      "category": "casual",
+      "sizes": [
+        39,
+        40,
+        41,
+        42
+      ],
+      "colors": [
+        "#C0C0C0"
+      ],
+      "rating": 4.2,
+      "sold_count": 135,
+      "description": "A smooth-gliding casual shoe for effortless daily activities and relaxation. Silky smooth materials provide a luxurious feel against your feet. Flexible design allows natural foot movement without restrictions. Silver color represents elegance and sophistication.",
+      "price": 1200,
+      "discount_percent": 9,
+      "is_available": true,
+      "created_at": "2024-06-25",
+      "tags": [
+        "casual",
+        "smooth",
+        "silver",
+        "relaxation"
+      ],
+      "image_urls": [
+        "https://dkstatics-public.digikala.com/digikala-products/8224c0d04bc00fa35cc55589b1ff0a88ba8a1fa0_1678901018.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/format,webp/quality,q_80"
+      ]
+    },
+    {
+      "id": "35",
+      "brand": "Reebok",
+      "title": "Falkon Velocity Sprint",
+      "category": "running",
+      "sizes": [
+        41,
+        42,
+        43
+      ],
+      "colors": [
+        "#2F4F4F"
+      ],
+      "rating": 4.8,
+      "sold_count": 412,
+      "description": "A velocity-focused sprint shoe engineered for maximum acceleration and explosive power. Advanced biomechanics support explosive take-offs and rapid deceleration. Minimalist design reduces unnecessary weight and distractions. Dark slate grey color represents power and determination.",
+      "price": 1720,
+      "discount_percent": 26,
+      "is_available": true,
+      "created_at": "2024-07-01",
+      "tags": [
+        "running",
+        "sprint",
+        "velocity",
+        "grey"
+      ],
+      "image_urls": [
+        "https://dkstatics-public.digikala.com/digikala-products/cadeca47ea507ea302d9d5988d73daec8cc878cb_1678895892.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/format,webp/quality,q_80"
+      ]
+    },
+    {
+      "id": "36",
+      "brand": "Asics",
+      "title": "Falkon Recovery Comfort",
+      "category": "recovery",
+      "sizes": [
+        38,
+        39,
+        40,
+        41,
+        42
+      ],
+      "colors": [
+        "#F0F8FF"
+      ],
+      "rating": 4.3,
+      "sold_count": 167,
+      "description": "A specialized recovery shoe designed for post-workout relaxation and injury prevention. Plush cushioning promotes faster muscle recovery and reduces soreness. Perfect for wearing immediately after intense training sessions. Alice blue color has a calming psychological effect.",
+      "price": 1180,
+      "discount_percent": 10,
+      "is_available": true,
+      "created_at": "2024-07-05",
+      "tags": [
+        "recovery",
+        "comfort",
+        "rest",
+        "blue"
+      ],
+      "image_urls": [
+        "https://dkstatics-public.digikala.com/digikala-products/5e4b5790ad4d7709df6cfd3329b5b0276a97c11c_1735926285.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/format,webp/quality,q_80"
+      ]
+    },
+    {
+      "id": "37",
+      "brand": "Mizuno",
+      "title": "Falkon Stadium Champion",
+      "category": "professional",
+      "sizes": [
+        41,
+        42,
+        43,
+        44
+      ],
+      "colors": [
+        "#1E1E1E"
+      ],
+      "rating": 4.9,
+      "sold_count": 567,
+      "description": "A championship-caliber shoe worn by elite athletes and professional competitors in major stadiums. Advanced performance technology optimizes every aspect of athletic movement. Used by Olympic athletes and world champions for record-breaking performances. Jet black color represents elite status and professional excellence.",
+      "price": 1850,
+      "discount_percent": 28,
+      "is_available": true,
+      "created_at": "2024-07-10",
+      "tags": [
+        "professional",
+        "champion",
+        "elite",
+        "black"
+      ],
+      "image_urls": [
+        "https://dkstatics-public.digikala.com/digikala-products/eb55ddacf57fd75c267a62241a6506b85fd8d5be_1780067350.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/format,webp/quality,q_80"
+      ]
+    },
+    {
+      "id": "38",
+      "brand": "Saucony",
+      "title": "Falkon Modern Chic",
+      "category": "urban",
+      "sizes": [
+        39,
+        40,
+        41,
+        42
+      ],
+      "colors": [
+        "#8B008B"
+      ],
+      "rating": 4.4,
+      "sold_count": 156,
+      "description": "A modern chic urban shoe that combines contemporary design with timeless appeal. Deep purple color is trendy yet versatile for multiple occasions. Premium materials ensure durability without compromising style. Perfect for fashion-conscious individuals who appreciate modern aesthetics.",
+      "price": 1380,
+      "discount_percent": 14,
+      "is_available": true,
+      "created_at": "2024-07-15",
+      "tags": [
+        "urban",
+        "chic",
+        "modern",
+        "purple"
+      ],
+      "image_urls": [
+        "https://dkstatics-public.digikala.com/digikala-products/05cd01b35a7f8f61d93afd517bf6c4bb867649ee_1781178447.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/format,webp/quality,q_80"
+      ]
+    },
+    {
+      "id": "39",
+      "brand": "Brooks",
+      "title": "Falkon Swift Runner",
+      "category": "running",
+      "sizes": [
+        40,
+        41,
+        42,
+        43
+      ],
+      "colors": [
+        "#FF6347"
+      ],
+      "rating": 4.6,
+      "sold_count": 267,
+      "description": "A swift and agile running shoe for runners seeking speed with stability. Quick-response technology provides immediate ground feedback. Lightweight frame allows swift directional changes without compromising support. Tomato red color symbolizes energy and speed.",
+      "price": 1380,
+      "discount_percent": 16,
+      "is_available": true,
+      "created_at": "2024-07-20",
+      "tags": [
+        "running",
+        "swift",
+        "speed",
+        "red"
+      ],
+      "image_urls": [
+        "https://dkstatics-public.digikala.com/digikala-products/8dc251314f669839945a525b40689c065c939d99_1662907879.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/format,webp/quality,q_80"
+      ]
+    },
+    {
+      "id": "40",
+      "brand": "Hoka",
+      "title": "Falkon Endurance Pro",
+      "category": "running",
+      "sizes": [
+        40,
+        41,
+        42,
+        43,
+        44
+      ],
+      "colors": [
+        "#808000"
+      ],
+      "rating": 4.7,
+      "sold_count": 334,
+      "description": "An endurance-focused running shoe designed for marathon training and ultra-long distance running. Superior midsole technology reduces fatigue during extended runs. Enhanced cushioning protects feet during repetitive impacts over many miles. Olive color blends perfectly with natural outdoor environments.",
+      "price": 1550,
+      "discount_percent": 22,
+      "is_available": true,
+      "created_at": "2024-07-25",
+      "tags": [
+        "running",
+        "endurance",
+        "marathon",
+        "olive"
+      ],
+      "image_urls": [
+        "https://dkstatics-public.digikala.com/digikala-products/4cc0dc5c66001d8afc20babc178614dc22cb86e0_1639258303.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/format,webp/quality,q_80"
+      ]
+    },
+    {
+      "id": "41",
+      "brand": "Nike",
+      "title": "Falkon Heritage Classic",
+      "category": "classic",
+      "sizes": [
+        39,
+        40,
+        41,
+        42
+      ],
+      "colors": [
+        "#8B4513"
+      ],
+      "rating": 4.5,
+      "sold_count": 201,
+      "description": "A heritage classic shoe honoring traditional craftsmanship and timeless design principles. Vintage-inspired elements combined with modern comfort technologies. Premium leather construction ages beautifully over time, developing unique character. Saddle brown color represents tradition and reliability.",
+      "price": 1410,
+      "discount_percent": 17,
+      "is_available": true,
+      "created_at": "2024-08-01",
+      "tags": [
+        "classic",
+        "heritage",
+        "vintage",
+        "brown"
+      ],
+      "image_urls": [
+        "https://dkstatics-public.digikala.com/digikala-products/db339e8592df7a5ad8c8c2eef8608d81bf28e23a_1639327691.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/format,webp/quality,q_80"
+      ]
+    },
+    {
+      "id": "42",
+      "brand": "Adidas",
+      "title": "Falkon Innovation Max",
+      "category": "premium",
+      "sizes": [
+        41,
+        42,
+        43
+      ],
+      "colors": [
+        "#00BFFF"
+      ],
+      "rating": 4.9,
+      "sold_count": 589,
+      "description": "The ultimate innovation shoe representing the cutting edge of athletic footwear technology. Incorporating futuristic materials and advanced engineering breakthroughs. Maximum performance enhancement across all athletic dimensions and disciplines. Deep sky blue color symbolizes forward-thinking innovation and limitless potential.",
+      "price": 1900,
+      "discount_percent": 30,
+      "is_available": true,
+      "created_at": "2024-08-05",
+      "tags": [
+        "premium",
+        "innovation",
+        "technology",
+        "blue"
+      ],
+      "image_urls": [
+        "https://dkstatics-public.digikala.com/digikala-products/2a7f4006c1950a1a551ef8ba183b58f7d02701e7_1641918197.jpg?x-oss-process=image/resize,m_lfit,h_300,w_300/format,webp/quality,q_80"
+      ]
+    }
+  ],
+  "orders": [
+    {
+      "items": [
+        {
+          "id": "4",
+          "quantity": 1,
+          "size": 40,
+          "color": "#0000FF"
+        }
+      ],
+      "totalPrice": 0.12,
+      "id": "2JPG3tjGUWw"
+    },
+    {
+      "items": [
+        {
+          "id": "2",
+          "quantity": 7,
+          "size": 43,
+          "color": "#000000"
+        }
+      ],
+      "totalPrice": 0.88,
+      "id": "ruhmkbgCxHU"
+    },
+    {
+      "items": [
+        {
+          "id": "1",
+          "quantity": 4,
+          "size": 42,
+          "color": "#0000FF"
+        },
+        {
+          "id": "8",
+          "quantity": 1,
+          "size": 40,
+          "color": "#DC143C"
+        }
+      ],
+      "totalPrice": 0.59,
+      "id": "BXRsQ3hsiZg"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

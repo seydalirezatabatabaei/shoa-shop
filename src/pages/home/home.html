@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shoea</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+    }
+  </style>
+
+</head>
+
+<body class="bg-gray-100">
+  <div id="header"></div>
+  
+  <main id="main-container"
+    class="left-0 right-0 py-20 mx-auto max-w-md border border-gray-200 h-screen bg-white overflow-y-auto px-4 py-2">
+
+     <!-- search section -->
+    <input id="searchInput" type="text" placeholder="Search" class="w-full rounded-lg hover:border-red-500 px-3 py-1">
+      <div id="notfoundImage" class=" hidden flex flex-col gap-5 justify-center items-center">
+    <img class="w-1/3 mt-15 " src="/assets/images/icons-not-found-80.png" alt="">
+    <h2> Not Found </h2>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatibus repellendus impedit enim quas, magni totam accusantium aut omnis inventore ab! Officiis sint at nostrum consequuntur voluptates, corporis pariatur nemo non!</p>
+  </div>
+
+  <!-- all brands and card section -->
+    <section id="main-container-section">
+         <!-- brand -->
+    <div id="brands" class="grid grid-cols-4 gap-4"></div>
+
+    <!-- text -->
+    <div class="flex justify-between">
+      <h2 class="font-semibold text-[20px] leading-[100%] tracking-normal align-middle">Most Papular</h2>
+      <h2 class="font-semibold text-[16px] leading-[100%] tracking-normal align-middle">see all</h2>
+    </div>
+
+    <!-- filter -->
+
+    <div id="filter-brands" class="overflow-x-auto flex mt-5 gap-3">
+      <div data-brand="All"
+        class="brand-btn flex items-center justify-center border border-black border-[2px] rounded-[25px] py-[10px] px-[20px] font-inter font-semibold whitespace-nowrap cursor-pointer">
+        All
+      </div>
+    </div>
+
+    <!-- card -->
+    <div id="card" class="overflow-y-auto grid grid-cols-2 gap-3 mt-3 p-2"></div>
+
+    </section>
+   
+
+  </main>
+  <div id="navbar"></div>
+  <script type="module" src="home.js"></script>
+</body>
+
+</html>

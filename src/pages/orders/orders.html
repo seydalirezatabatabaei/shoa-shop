@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shoea Shop</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-gray-100">
+  <div id="header"></div>
+  <main
+    class="left-0 right-0 py-20 mx-auto max-w-md border border-gray-200 h-screen bg-white overflow-y-auto px-4 py-2">
+    <!-- search logo and three dots -->
+    <div class="flex items-baseline justify-between px-2 mt-5">
+      <span class="flex gap-2">
+        <img class="w-[20px]" src="/assets/icons/logo.png" alt="">
+        <h1 class="font-semibold text-2xl"> My Order </h1>
+      </span>
+      <span class="flex gap-2">
+        <img src="/assets/images/search (1).svg" alt="">
+        <img src="/assets/images/circle-ellipsis.svg" alt="">
+      </span>
+    </div>
+
+    <!-- active and complet section -->
+    <div class="flex justify-evenly mt-8">
+      <span class="font-semibold text-2xl border-b-8 px-12"> Active </span>
+      <span class="font-semibold text-2xl border-b-8 px-12"> Completed </span>
+    </div>
+
+    <!-- cart container -->
+    <div id="shoe-cart-container" class="h-full w-full bg-white overflow-y-auto px-4 py-2">
+     
+    </div>
+
+  </main>
+  <div id="navbar"></div>
+  <script type="module" src="orders.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Document</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-gray-100">
+  <div id="header"></div>
+
+  <!-- modal -->
+ <div id="modal-cart" class="hidden fixed bottom-0 left-0 right-0 mx-auto max-w-md bg-black/20 h-screen px-4 py-2 z-50">
+  <div
+    class="fixed bottom-0 left-0 right-0 mx-auto max-w-md bg-white border border-gray-200 px-4 py-2 flex flex-col items-center h-1/3 rounded-t-[70px] z-50">
+
+    <h2>Remove From Cart?</h2>
+
+    <div class="h-full w-full bg-white px-4 py-2 mt-5">
+      <div class="flex w-full">
+        <span class="w-1/3">
+          <img id="modal-image" src="" alt="shoe image" class="rounded-xl">
+        </span>
+
+        <span class="flex flex-col gap-3 flex-1">
+          <span class="flex justify-between">
+            <h1 id="modal-title" class="text-2xl font-semibold"></h1>
+          </span>
+
+          <span class="flex">
+            <span id="modal-color" class="px-3 text-gray-400"></span>
+            <p id="modal-size" class="border-l px-3 text-gray-400"></p>
+          </span>
+
+          <span class="flex justify-evenly w-full">
+            <p id="modal-price" class="text-2xl font-extrabold"></p>
+
+            <div class="flex items-center gap-4 bg-gray-100 rounded-full px-4 py-2">
+              <button id="modal-minus" class="text-xl font-bold">-</button>
+              <span id="modal-qty" class="font-bold">1</span>
+              <button id="modal-plus" class="text-xl font-bold">+</button>
+            </div>
+          </span>
+        </span>
+      </div>
+    </div>
+
+    <span class="mb-5 flex gap-3">
+      <button id="confirm-remove-btn" class="bg-black text-white rounded-full px-12 py-2 text-sm font-medium">
+        Yes Remove
+      </button>
+      <button id="cancel-remove-btn" class="bg-gray-500 text-white rounded-full px-12 py-2 text-sm font-medium">
+        Cancel
+      </button>
+    </span>
+  </div>
+</div>
+
+
+  <main
+    class="left-0 right-0 py-20 mx-auto max-w-md border border-gray-200 h-screen bg-white overflow-y-auto px-4 py-2">
+    <!-- search logo and three dots -->
+    <div class="flex items-baseline justify-between px-2 mt-5">
+      <span class="flex gap-2">
+        <img class="w-[20px]" src="/assets/icons/logo.png" alt="">
+        <h1 class="font-semibold text-2xl"> My Cart </h1>
+      </span>
+      <span class="flex gap-2">
+        <img src="/assets/images/search (1).svg" alt="">
+        <img src="/assets/images/circle-ellipsis.svg" alt="">
+      </span>
+    </div>
+
+    <!-- cart container -->
+    <div id="shoe-cart-container" class="h-full w-full bg-white overflow-y-auto px-4 py-2 mt-5">
+    </div>
+
+  </main>
+
+  <!-- checkout and total price -->
+  <div
+  class="fixed bottom-15 left-0 right-0 mx-auto max-w-md bg-white border border-gray-200 px-4 py-2 flex justify-between">
+  <span>
+    <p>Total Price:</p>
+    <p id="cart-total-price">$0.00</p>
+  </span>
+
+  <button
+    id="checkout-btn"
+    class="bg-black text-white rounded-full px-12 py-2 text-sm font-medium">
+    Checkout
+  </button>
+</div>
+
+  <div id="navbar"></div>
+
+  <script type="module" src="cart.js"></script>
+</body>
+
+</html>

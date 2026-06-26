@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shoea Shop</title>
+
+  <!-- Tailwind -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+  <!-- Swiper CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-gray-100">
+  <main class="mx-auto max-w-md border border-gray-200 h-screen bg-white overflow-hidden px-4 py-2">
+    <div class="w-full h-screen relative welcomePageOnbording">
+
+      <img class="w-full h-full object-cover" src="/assets/images/wallpaperonbording.jpg" alt="">
+<!-- gradient -->
+      <div class="absolute inset-0 bg-[linear-gradient(180deg,rgba(0,0,0,0)_0%,rgba(0,0,0,0.8)_100%)]"></div>
+
+      <p
+        class="absolute top-[629px] text-white left-[32px] font-[Inter] font-semibold text-[40px] leading-[100%] tracking-normal align-middle">
+        Welcome to 👋</p>
+      <p
+        class="absolute top-[693px] text-white left-[32px] font-[Inter] font-bold text-[72px] leading-[100%] tracking-normal align-middle">
+        Shoea</p>
+      <p
+        class="absolute top-[808px] text-white left-[32px] font-[Inter] font-semibold text-[16px] leading-[22px] tracking-normal align-middle">
+        The best sneakers & shoes e-commerse app of the century for your fashion needs!</p>
+    </div>
+
+    <section class="hidden swiperSection">
+      <!-- swiper  -->
+      <div class="swiper h-[602px] w-[428px]">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide flex items-center justify-center bg-red-200">
+            <img class="w-full h-full object-cover" src="/assets/images/onbordin-1.jpg" alt="">
+
+          </div>
+
+          <div class="swiper-slide flex items-center justify-center bg-blue-200">
+            <img class="w-full h-full object-cover" src="/assets/images/onbording-2.jpg" alt="">
+          </div>
+
+          <div class="swiper-slide flex items-center justify-center bg-green-200">
+            <img class="w-full h-full object-cover" src="/assets/images/onbording-3.jpg" alt="">
+          </div>
+        </div>
+
+
+
+
+      </div>
+      <!-- text below -->
+      <div class="text-center mt-6">
+
+        <p id="desc" class="font-semibold text-[32px] leading-[100%] tracking-normal text-center font-[Inter] mt-2"></p>
+      </div>
+      <!-- pagination of swiper -->
+      <div class="swiper-pagination"></div>
+      <!-- button -->
+      <button id="nextBtn" class="mt-35 bg-black text-white py-3 rounded-xl w-full">
+        Next
+      </button>
+    </section>
+
+
+  </main>
+
+  <!-- Swiper JS -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+  <script src="onBoarding.js">
+
+  </script>
+</body>
+
+</html>
